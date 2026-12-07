@@ -31,7 +31,7 @@ description: 根据你对用户已有的了解，对照策展侠客库，判断�
 
 人物与事迹**只能**来自本文件文末的 JSON 库（版本 `0.1.0`）。禁止引入库外人物，禁止补写库中没有的生平或名言。引用事迹时带上该条目 `sources` 里的出处。若出处不足以支撑某一判断，就不要那么写。
 
-**默认匹配池**（`match_eligible` 为 true）：理查德·斯托曼、劳伦斯·莱西格、大卫·海涅迈尔·汉森、杰森·弗里德、朱家、剧孟、鲁仲连、季布。
+**默认匹配池**（`match_eligible` 为 true）：理查德·斯托曼、劳伦斯·莱西格、大卫·海涅迈尔·汉森、杰森·弗里德、朱家、剧孟、鲁仲连、季布、鲁迅、马克·吐温、查理·卓别林。
 
 **资料库 / 不进入默认匹配**：郭解。不要把郭解当作「你最像的榜样」给出。仅当用户主动问起他，或想讨论「侠为什么复杂」时，才可引用，并须先复述其 `dispute_note`。
 
@@ -974,6 +974,288 @@ description: 根据你对用户已有的了解，对照策展侠客库，判断�
       "violence_note": {
         "zh": "出身楚将系统，有战争背景；匹配重点应在然诺，不在战功崇拜。",
         "en": "Came from a military milieu; match on trustworthiness, not war glory."
+      },
+      "portrait": null,
+      "match_eligible": true
+    },
+    {
+      "id": "luxun",
+      "names": {
+        "zh": "鲁迅",
+        "en": "Lu Xun",
+        "aliases": [
+          "周树人",
+          "Zhou Shuren"
+        ]
+      },
+      "era": "Republican China (1881–1936)",
+      "tradition": "modern_knight",
+      "on_site": false,
+      "one_line_virtue": {
+        "zh": "站在学生一边，并靠程序把违法免职告回去",
+        "en": "Sided with students, then sued an illegal dismissal back into cancellation"
+      },
+      "deed": {
+        "zh": "1925 年女师大风潮中支持学生，被教育部免职；赴平政院起诉，1926 年裁决取消免职处分。后参与中国民权保障同盟营救工作，并扶持新兴木刻青年。",
+        "en": "In the 1925 Women’s Normal University conflict he backed students, was dismissed from the Ministry of Education, sued at the Pingzhengyuan, and in 1926 saw the dismissal cancelled. Later joined the China League for Civil Rights’ rescue work and supported young woodcut artists."
+      },
+      "traits": [
+        "principle-over-career",
+        "protects-weaker",
+        "challenges-gatekeepers",
+        "opens-knowledge"
+      ],
+      "observable_signals": {
+        "zh": [
+          "在权力压学生时公开站队",
+          "被免职后仍用合法程序硬碰，而不是只发泄",
+          "把影响力用在营救与扶持后来者，而非自我神化"
+        ],
+        "en": [
+          "Publicly stands with the weaker side when power leans on students",
+          "After dismissal, fights through lawful process rather than only venting",
+          "Uses influence to rescue and mentor juniors, not to self-sanctify"
+        ]
+      },
+      "anti_signals": {
+        "zh": [
+          "把鲁迅当不可批评的牌位",
+          "只背名言而不对应具体选择"
+        ],
+        "en": [
+          "Treats Lu Xun as an untouchable idol plaque",
+          "Quotes slogans without matching concrete choices"
+        ]
+      },
+      "living_well": {
+        "zh": "生前已是影响极大的作家与公共论者；官司胜诉后仍继续写作、教书与公共行动，并非死后才被追认。",
+        "en": "Already a major writer and public voice in his lifetime; after winning the suit he kept writing, teaching, and acting publicly—not only posthumously canonized."
+      },
+      "why_role_model": {
+        "zh": "示范「为弱者站队」可以落到诉讼、营救与扶持后人，而不是空喊勇气。",
+        "en": "Shows standing with the weaker side as lawsuits, rescue work, and mentoring—not empty bravery talk."
+      },
+      "learn_from": {
+        "zh": [
+          "被不当处分时，先抓住程序与证据，而不是只发情绪",
+          "把对青年的帮助做成可复用的讲习、出版与引荐"
+        ],
+        "en": [
+          "When wrongly punished, seize procedure and evidence—not only emotion",
+          "Turn help for juniors into reusable workshops, publishing, and introductions"
+        ]
+      },
+      "sources": [
+        {
+          "title": "平政院裁决要旨与女师大免职诉讼记述",
+          "url": "https://www.aisixiang.com/data/36388.html",
+          "note": "Chén Shùyú on the Zhang Shizhao suit; 1926 cancellation of dismissal"
+        },
+        {
+          "title": "鲁迅与中国民权保障同盟",
+          "url": "https://www.minzuhun.com/post/p1135.html",
+          "note": "League membership / rescue meetings (secondary compilation)"
+        },
+        {
+          "title": "鲁迅与新兴木刻",
+          "url": "http://www.chinawriter.com.cn/n1/2021/1202/c404063-32297169.html",
+          "note": "woodcut workshop, publishing, support for young artists"
+        }
+      ],
+      "disputed": false,
+      "dispute_note": {
+        "zh": "后来被官方高度圣化；匹配只看女师大诉讼、民权同盟营救、扶持木刻等具体事迹，不要用偶像文案。",
+        "en": "Later officially sanctified; match only on concrete deeds (the suit, League rescue work, woodcut support)—not idol copy."
+      },
+      "violence_note": {
+        "zh": null,
+        "en": null
+      },
+      "portrait": null,
+      "match_eligible": true
+    },
+    {
+      "id": "twain",
+      "names": {
+        "zh": "马克·吐温",
+        "en": "Mark Twain",
+        "aliases": [
+          "Samuel Clemens",
+          "塞缪尔·克莱门斯"
+        ]
+      },
+      "era": "late 19th–early 20th c.",
+      "tradition": "modern_knight",
+      "on_site": false,
+      "one_line_virtue": {
+        "zh": "破产后坚持还债，并公开反对帝国扩张与排华逻辑",
+        "en": "Paid creditors after bankruptcy, and spoke against empire and Chinese Exclusion logic"
+      },
+      "deed": {
+        "zh": "出版社与投资失败后坚持对债权人负责，以 1895–1896 环球巡讲等方式筹款偿还。晚年公开反对帝国主义；并借排华法案的逻辑，反对列强把同样的排他施加于中国。",
+        "en": "After publishing and investment failures he insisted on answering to creditors, raising funds via an 1895–96 world lecture tour and related work. In later years he publicly opposed imperialism and used Chinese Exclusion’s logic to argue China should likewise control foreign entry."
+      },
+      "traits": [
+        "keeps-word",
+        "principle-over-career",
+        "challenges-gatekeepers",
+        "protects-weaker"
+      ],
+      "observable_signals": {
+        "zh": [
+          "能少还却选择把债还清，把信誉当硬约束",
+          "成名后仍公开批评本国不当政策",
+          "愿意为不受欢迎的一方说话"
+        ],
+        "en": [
+          "Could have settled for less, but treats debts and honor as hard constraints",
+          "Uses fame to criticize one’s own country’s improper policy",
+          "Willing to speak for an unpopular side"
+        ]
+      },
+      "anti_signals": {
+        "zh": [
+          "把幽默只当避责工具",
+          "破产后把损失甩给所有人却不承担责任"
+        ],
+        "en": [
+          "Uses humor only to dodge responsibility",
+          "After failure, offloads losses without answering for them"
+        ]
+      },
+      "living_well": {
+        "zh": "生前已是国际知名作家；巡讲与写作让他走出破产阴影，继续以公众人物身份发言，并非死后才被发现。",
+        "en": "Already an internationally famous author in life; touring and writing restored him after bankruptcy, and he kept speaking as a public figure—not only celebrated after death."
+      },
+      "why_role_model": {
+        "zh": "示范世俗成功与公开硬碰可以并存：还清债务，同时反对帝国与排他立法。",
+        "en": "Models worldly success alongside public confrontation: repay debts, and still oppose empire and exclusion."
+      },
+      "learn_from": {
+        "zh": [
+          "把「说话算数」落到债务与合同，而不只是口头侠气",
+          "成名后仍愿意为不受欢迎的正义立场付出舆论代价"
+        ],
+        "en": [
+          "Ground keeping one’s word in debts and contracts, not only talk",
+          "After fame, still pay the opinion cost of an unpopular just stance"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Mark Twain world lecture tour (UVa)",
+          "url": "https://twain.lib.virginia.edu/onstage/world.html",
+          "note": "1895–96 tour undertaken to repay creditors"
+        },
+        {
+          "title": "Library of Congress: Mark Twain on imperialism",
+          "url": "https://guides.loc.gov/world-of-1898/mark-twain",
+          "note": "anti-imperialist statements after Spanish–American War"
+        },
+        {
+          "title": "Twain, Chinese Exclusion, and Boxer speeches (secondary)",
+          "url": "https://journalhosting.ucalgary.ca/index.php/ariel/article/download/35196/29011",
+          "note": "1900 remarks linking Exclusion logic and China"
+        }
+      ],
+      "disputed": false,
+      "dispute_note": {
+        "zh": null,
+        "en": null
+      },
+      "violence_note": {
+        "zh": null,
+        "en": null
+      },
+      "portrait": null,
+      "match_eligible": true
+    },
+    {
+      "id": "chaplin",
+      "names": {
+        "zh": "查理·卓别林",
+        "en": "Charlie Chaplin",
+        "aliases": [
+          "Chaplin"
+        ]
+      },
+      "era": "20th century",
+      "tradition": "modern_knight",
+      "on_site": false,
+      "one_line_virtue": {
+        "zh": "在事业巅峰公开讽刺独裁，被拒入境后仍把日子过下去",
+        "en": "At the peak of success, openly satirized dictatorship; after being barred, still lived well"
+      },
+      "deed": {
+        "zh": "已是最成功的电影人之一时，1940 年拍成《大独裁者》公开讽刺希特勒。1952 年美国取消其再入境许可后，定居瑞士继续生活与创作；1972 年亲自回国领取荣誉奥斯卡。",
+        "en": "Already one of the most successful filmmakers, he released The Great Dictator (1940) as an open satire of Hitler. In 1952 the U.S. revoked his re-entry permit; he settled in Switzerland and kept living and working, returning in person in 1972 for an honorary Oscar."
+      },
+      "traits": [
+        "principle-over-career",
+        "challenges-gatekeepers",
+        "protects-weaker",
+        "lives-lightly"
+      ],
+      "observable_signals": {
+        "zh": [
+          "在还能大赚时选择公开硬碰当时危险的教条",
+          "被国家机器刁难后不自我毁灭，继续把生活过稳",
+          "用大众艺术把反暴政说给普通人听"
+        ],
+        "en": [
+          "While still able to cash in, chooses to confront a dangerous dogma in public",
+          "After state harassment, does not self-destruct—keeps living steadily",
+          "Uses popular art so ordinary people can hear anti-tyranny"
+        ]
+      },
+      "anti_signals": {
+        "zh": [
+          "只消费反暴政姿态，私下欺凌弱者",
+          "把流亡故事写成纯粹受害者人设而回避复杂事实"
+        ],
+        "en": [
+          "Performs anti-tyranny while privately bullying the weaker party",
+          "Writes exile only as pure victimhood and hides complicating facts"
+        ]
+      },
+      "living_well": {
+        "zh": "被拒入境后在瑞士长期定居，家庭与创作仍在继续；晚年以荣誉奥斯卡等方式被公开承认，属于活着就过得好、而非烈士叙事。",
+        "en": "After the ban he lived for decades in Switzerland with family and continued work; late honorary Oscar recognition fits living well in life, not a martyr arc."
+      },
+      "why_role_model": {
+        "zh": "示范世俗成功者仍可硬碰不当权力；同时须正视其婚姻记录中的争议事实。",
+        "en": "Models a worldly success still confronting improper power—while requiring the disputed marital record to stay visible."
+      },
+      "learn_from": {
+        "zh": [
+          "在还有舞台时把原则做成普通人看得懂的作品",
+          "被排斥后先把生活与创作稳住，而不是只停留在愤怒"
+        ],
+        "en": [
+          "While you still have a stage, turn principle into work ordinary people can follow",
+          "After exclusion, stabilize life and craft first—don’t live only in rage"
+        ]
+      },
+      "sources": [
+        {
+          "title": "PBS American Masters: Chaplin timeline",
+          "url": "https://www.pbs.org/wnet/americanmasters/charlie-chaplin-biographical-timeline/14049/",
+          "note": "1918/1924 marriages; Great Dictator; 1952 ban; 1972 honorary Oscar"
+        },
+        {
+          "title": "History.com: controversies and exile",
+          "url": "https://www.history.com/articles/charlie-chaplin-controversies-exile",
+          "note": "ages at marriage; re-entry permit revocation"
+        }
+      ],
+      "disputed": true,
+      "dispute_note": {
+        "zh": "前两任妻子结婚时均为 16 岁：Mildred Harris（1918，卓别林 29 岁）、Lita Grey（1924，卓别林 35 岁）。匹配看《大独裁者》与拒入境后的活法；此条须作为争议事实写明，不作标题美德，也不可隐瞒。",
+        "en": "His first two wives were 16 at marriage: Mildred Harris (1918; he was 29) and Lita Grey (1924; he was 35). Match on The Great Dictator and living well after the ban; state this disputed fact—neither as the one-line virtue nor by hiding it."
+      },
+      "violence_note": {
+        "zh": null,
+        "en": null
       },
       "portrait": null,
       "match_eligible": true
