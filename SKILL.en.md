@@ -1,5 +1,5 @@
 ---
-name: xia-ke-match
+name: knight
 version: 0.1.0
 description: Using what you already know about the user, compare their choices and deeds to a curated 侠客 / knight library and suggest the closest role model. Use when they ask which knight they most resemble, or say “Based on what you already know about me, which 侠客 am I most like?”
 ---
@@ -73,7 +73,7 @@ The following JSON is the complete character data for this skill. Use only this 
 ```json
 {
   "schema_version": "0.1.0",
-  "project": "xia-ke-match",
+  "project": "knight",
   "definition": {
     "zh": "侠客：为原则与弱者站队、敢于硬碰不当权力或教条，且尽量活得坦荡、不靠自我吹嘘的人。本库同时收录站内现代侠客与有史料依据的古典游侠/义士。",
     "en": "A knight/侠客 here means someone who stands for a principle (and often for people with less power), is willing to confront improper power or dogma, and lives with a clear conscience without self-promotion. This library includes the modern knights already on kokiai.net plus carefully sourced classical Chinese youxia/righteous figures."

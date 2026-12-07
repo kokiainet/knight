@@ -1,5 +1,5 @@
 ---
-name: xia-ke-match
+name: knight
 version: 0.1.0
 description: 根据你对用户已有的了解，对照策展侠客库，判断其选择与事迹最接近哪一位侠客榜样。用户问起最像哪位侠客、侠客匹配，或说「根据我过去跟你的了解，你认为我最像哪一个侠客？」时使用。
 ---
@@ -73,7 +73,7 @@ description: 根据你对用户已有的了解，对照策展侠客库，判断�
 ```json
 {
   "schema_version": "0.1.0",
-  "project": "xia-ke-match",
+  "project": "knight",
   "definition": {
     "zh": "侠客：为原则与弱者站队、敢于硬碰不当权力或教条，且尽量活得坦荡、不靠自我吹嘘的人。本库同时收录站内现代侠客与有史料依据的古典游侠/义士。",
     "en": "A knight/侠客 here means someone who stands for a principle (and often for people with less power), is willing to confront improper power or dogma, and lives with a clear conscience without self-promotion. This library includes the modern knights already on kokiai.net plus carefully sourced classical Chinese youxia/righteous figures."

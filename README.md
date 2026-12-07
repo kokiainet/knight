@@ -1,6 +1,6 @@
-# 侠客匹配（xia-ke-match）
+# 侠客匹配（knight）
 
-把 [`SKILL.md`](SKILL.md) 放到你自己的 AI 的 skills 目录，常见路径是 `.agents/skills/xia-ke-match/SKILL.md`，也可以把整份文件贴进对话。
+把 [`SKILL.md`](SKILL.md) 放到你自己的 AI 的 skills 目录，常见路径是 `.agents/skills/knight/SKILL.md`，也可以把整份文件贴进对话。
 
 然后对你的 AI 说：
 
